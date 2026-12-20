@@ -15,11 +15,8 @@ Each project lives in its own folder with code, schematic and a short README.
 | # | Project | Description | Status |
 |---|---|---|---|
 | 01 | [Traffic Lights](01-traffic-lights) | Car and pedestrian traffic light started by a button | Done |
-|---|---|---|---|
 | 02 | [Automated parking system](02-automated-parking-system) | Ramp that opens automaticaly | Done |
-|---|---|---|---|
 | 03 | [Ultrasonic Sensor](03-ultrasonic_sensor) | Basic principle on how ultrasonic sensor works | Done |
-|---|---|---|---|
 | 04 | [Joystick Module](04-joystick-module) | Basic principle on how joystick module works, with small pygame code to move ball around. | In Work |
 More projects will be added here as I build them.
 
