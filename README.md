@@ -18,7 +18,7 @@ Each project lives in its own folder with code, schematic and a short README.
 |---|---|---|---|
 | 02 | [Automated parking system](02-automated-parking-system) | Ramp that opens automaticaly | Done |
 |---|---|---|---|
-| 03 | [Ultrasonic Sensor](02-ultrasonic_sensor) | Basic principle on how ultrasonic sensor works | Done |
+| 03 | [Ultrasonic Sensor](03-ultrasonic_sensor) | Basic principle on how ultrasonic sensor works | Done |
 |---|---|---|---|
 | 04 | [Joystick Module](04-joystick-module) | Basic principle on how joystick module works, with small pygame code to move ball around. | In Work |
 More projects will be added here as I build them.

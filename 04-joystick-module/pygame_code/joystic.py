@@ -70,6 +70,9 @@ while not exit:
             except ValueError:
                 pass
 
-    pygame.draw.circle(surface=window,color = (0,255,0), center= (x_coordinate,y_coordinate), radius= 25)
+    if button_state == 0:                
+      pygame.draw.circle(surface=window,color = (0,0,255), center= (x_coordinate,y_coordinate), radius= 25)
+    else:
+      pygame.draw.circle(surface=window,color = (0,255,0), center= (x_coordinate,y_coordinate), radius= 25)
 
     pygame.display.update()
