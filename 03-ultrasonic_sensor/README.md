@@ -32,3 +32,7 @@ The HC-SR04 ultrasonic sensor is powered from 5V and GND on the Arduino Uno R3. 
 ## Build and upload
 
 Requires VS Code with the PlatformIO extension.
+
+pio run               # build
+pio run -t upload     # upload to the board
+
