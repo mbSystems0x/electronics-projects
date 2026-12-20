@@ -1,4 +1,4 @@
-# 03 - Ultrasonic Distance Sensor - Done
+# 03 - Ultrasonic Distance Sensor
 
 A basic distance measurement project using an ultrasonic distance sensor (HC-SR04) on an Arduino Uno R3. The sensor sends a short ultrasonic pulse, measures the echo return time, calculates the distance in centimeters, and prints the readings to the Serial Monitor every 100 ms.
 
