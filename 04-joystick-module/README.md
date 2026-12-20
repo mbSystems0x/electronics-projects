@@ -1,5 +1,5 @@
 Markdown
-# 04 - Joystick Circle Control - In Work
+# 04 - Joystick Circle Control
 
 An analog joystick controller project using an Arduino Uno R4 that reads X/Y axes and button state, sends comma-separated values over Serial, and moves a green circle in a `1000x1000` Pygame window. Currently, X and Y coordinates map to the circle position and `button_state` is parsed in Python, while visual/interactive behavior tied to the button is still pending.
 
